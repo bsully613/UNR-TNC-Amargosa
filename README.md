@@ -1,2 +1,6 @@
 # UNR-TNC-Amargosa
-Code for analysis of soil and veg data from Amargosa wetlands. This code recreates stats and figures for Parker et al. in review.
+This repository contains R code used for analyses in:
+
+Parker et al. (in review)
+
+The script reproduces the figures and statistical analyses in the manuscript
